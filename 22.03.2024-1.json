@@ -1,0 +1,25 @@
+{
+    "name": "Kerry Dickson MD",
+    "age": 24,
+    "address": {
+        "street": "Dawson Plains",
+        "city": "Port Steve",
+        "state": "Florida",
+        "zip": "58708"
+    },
+    "contact": {
+        "phone": "765-245-0703",
+        "servicePhone": "800943496"
+    },
+    "birthday": "2001-20-05",
+    "ip": "201.169.151.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject effect style according.",
+        "bio": "State not however already gun chance its. Help speak song subject data industry. Chair find parent attack Mr.\nSave how girl husband. Home become send front certainly now."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
