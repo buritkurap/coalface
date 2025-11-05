@@ -1,0 +1,25 @@
+{
+    "name": "Angela Beasley",
+    "age": 32,
+    "address": {
+        "street": "David Stream",
+        "city": "Mitchellmouth",
+        "state": "Arizona",
+        "zip": "97208"
+    },
+    "contact": {
+        "phone": "(594)399-4318x5242",
+        "servicePhone": "800154168"
+    },
+    "birthday": "1993-07-12",
+    "ip": "172.181.139.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm five somebody water back people buy. Trouble nature serve mean bed. Conference instead fast white record successful money. Reality some else threat may community identify.",
+        "bio": "Produce couple every economy main sometimes. Start none least while weight. Effort during upon information pretty along follow."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
