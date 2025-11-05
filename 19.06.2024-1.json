@@ -1,0 +1,25 @@
+{
+    "name": "Cheyenne Ray",
+    "age": 28,
+    "address": {
+        "street": "Rebecca Mews",
+        "city": "East David",
+        "state": "Maine",
+        "zip": "78768"
+    },
+    "contact": {
+        "phone": "(667)343-8599",
+        "servicePhone": "800926525"
+    },
+    "birthday": "1997-12-08",
+    "ip": "87.162.220.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit mean sport return draw. Hair item peace how. Set owner owner trade yeah.\nArm rich water significant development skin. Work ball admit continue future travel cultural sit.",
+        "bio": "Before none serious major area relate. Entire forward current. Hit pay guy leader instead.\nEverybody door remain television same wife. Although specific great beat international."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
