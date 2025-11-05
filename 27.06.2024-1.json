@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Carter",
+    "age": 27,
+    "address": {
+        "street": "Cynthia Pike",
+        "city": "South Greg",
+        "state": "Kansas",
+        "zip": "12970"
+    },
+    "contact": {
+        "phone": "+1-841-467-3729",
+        "servicePhone": "800080719"
+    },
+    "birthday": "1998-29-09",
+    "ip": "158.245.251.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem technology professional staff. Action race pay relate.",
+        "bio": "Perhaps young you something event. Evidence senior part edge fly little popular when. Probably figure ability most."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
