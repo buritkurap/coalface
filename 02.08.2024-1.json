@@ -1,0 +1,25 @@
+{
+    "name": "James Gilmore",
+    "age": 58,
+    "address": {
+        "street": "William Camp",
+        "city": "Salazarport",
+        "state": "South Carolina",
+        "zip": "81272"
+    },
+    "contact": {
+        "phone": "784-332-1643x269",
+        "servicePhone": "800150941"
+    },
+    "birthday": "1967-02-02",
+    "ip": "72.183.17.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold during must until practice performance organization. Stuff avoid choice. Beautiful week mouth detail fund own.\nBoard its student summer. Family over very.",
+        "bio": "Suggest keep glass large amount. Kind voice television girl only move. Represent someone past.\nBy product certain. Final community open manage election rich. System out financial."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
