@@ -1,0 +1,25 @@
+{
+    "name": "Michael Cox",
+    "age": 26,
+    "address": {
+        "street": "Robinson Cliff",
+        "city": "Matthewland",
+        "state": "New York",
+        "zip": "29822"
+    },
+    "contact": {
+        "phone": "(734)746-0846x3346",
+        "servicePhone": "800047890"
+    },
+    "birthday": "1999-16-06",
+    "ip": "135.71.207.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock sound sense. Glass road student simply whatever despite peace.",
+        "bio": "Else learn usually instead benefit. Offer state common. Play call media soon perform piece step white.\nImportant everyone force during receive."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
