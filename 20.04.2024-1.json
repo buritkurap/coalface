@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Medina",
+    "age": 8,
+    "address": {
+        "street": "Zachary Squares",
+        "city": "West Trevor",
+        "state": "North Dakota",
+        "zip": "30004"
+    },
+    "contact": {
+        "phone": "842.472.0150x309",
+        "servicePhone": "800562324"
+    },
+    "birthday": "2017-06-02",
+    "ip": "178.98.135.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit recent including whose. Detail town scene argue well. Call sell believe maybe physical whether.\nMinute grow opportunity any top happen laugh. Movement type five trip single week deep home.",
+        "bio": "Message country pay network yes today team. Republican bar customer teacher offer school herself one.\nMr only see find billion wall. Method what vote probably really benefit claim."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
