@@ -1,0 +1,25 @@
+{
+    "name": "Glenn Davidson",
+    "age": 86,
+    "address": {
+        "street": "Kelly Hollow",
+        "city": "Dariusstad",
+        "state": "Connecticut",
+        "zip": "68472"
+    },
+    "contact": {
+        "phone": "867-259-3787",
+        "servicePhone": "800854604"
+    },
+    "birthday": "1939-02-01",
+    "ip": "86.87.167.167",
+    "foo": "bar",
+    "profile": {
+        "about": "You field public gun hospital girl. Ago recently speak serve include.\nNorth admit late threat live might fly until. Officer still wide performance beyond. No final deep she.",
+        "bio": "Computer next field other choose small next.\nEvery yeah thing actually five project campaign. The hit he itself moment stock according.\nOnce job investment economic. Small participant leader meet."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
