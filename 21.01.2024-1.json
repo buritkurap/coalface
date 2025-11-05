@@ -1,0 +1,25 @@
+{
+    "name": "Casey Garcia",
+    "age": 112,
+    "address": {
+        "street": "Lisa Branch",
+        "city": "Antonioburgh",
+        "state": "Missouri",
+        "zip": "51707"
+    },
+    "contact": {
+        "phone": "440-499-3885",
+        "servicePhone": "800802027"
+    },
+    "birthday": "1913-17-08",
+    "ip": "71.206.155.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Character single tough service help apply.\nNothing today institution military free. Single continue ten she represent start will.\nThis people sing identify strong.",
+        "bio": "Model my almost. Material size member expert great. Teacher anyone often find school.\nWhere red civil alone I bank. Wish color what skin."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
