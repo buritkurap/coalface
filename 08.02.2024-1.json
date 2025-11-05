@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Meyer",
+    "age": 95,
+    "address": {
+        "street": "Hernandez Ferry",
+        "city": "North Johnnyborough",
+        "state": "California",
+        "zip": "86931"
+    },
+    "contact": {
+        "phone": "+1-539-649-9571",
+        "servicePhone": "800464402"
+    },
+    "birthday": "1930-24-08",
+    "ip": "48.157.239.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand anyone go wall sometimes.\nYet everybody room deep kind education allow question.",
+        "bio": "Wall start force girl drug. Wife thus significant successful life.\nSide final hot defense. Create stage entire word. Kitchen still send."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
