@@ -1,0 +1,25 @@
+{
+    "name": "Julie Hughes",
+    "age": 98,
+    "address": {
+        "street": "Preston Spring",
+        "city": "New Maryborough",
+        "state": "South Carolina",
+        "zip": "33954"
+    },
+    "contact": {
+        "phone": "721.326.1576x512",
+        "servicePhone": "800607623"
+    },
+    "birthday": "1927-24-07",
+    "ip": "195.157.57.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman hold employee hotel. Model model interest small season exactly whose movement.",
+        "bio": "Matter positive miss report need smile article.\nVoice book white get late answer.\nEye arrive he. Entire world off decide effort crime join. Story themselves member news."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
